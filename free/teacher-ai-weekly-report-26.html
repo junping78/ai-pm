@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>教师免费AI工具周报 · 第26期 · 2026年12月18日</title>
+<meta name='description' content='教师免费AI工具周报第26期：豆包工作12月10日面向全国教师免费赠送6个月教师专属会员（总价值1053元），含每月68元标准套餐等值额度与每月超百元创作额度包，领取持续至2027年1月31日，电脑端发口令「教师认证」即可领取，教师工作台同步升级交互式课件、作业批改与个性化出题并接入学科网、菁优网；DeepSeek 12月14日更新V4.1-Flash-1214，强化电脑操作与并行工具调用，C端网页/App仍完全免费无付费墙、无广告；国家智慧教育平台「用AI」板块新增十几款工具含苏格拉底式九章理科智能讲题；12月收费地图再核验，DeepSeek、腾讯元宝、文心C端仍免费，Kimi官网现行价月付49/99/199/699/1399元、年付折算约39/79/159/559/1119元，豆包标准68/加强200/高级500元、学生38元特惠至12/31且认证有效6个月，千问取消每日登录赠积分、新人300积分3个月有效，智谱清言VIP79/SVIP229元；国际侧ChatGPT教师版免费至2028/6、Claude教师版至2028/7/30、Gemini全教育版本免费但均限美国K-12，MagicSchool每周约20次生成、Brisk教师版免费、Gamma 400 credits不刷新。附五大教学场景、收费对比与国外工具门槛速查。'>
+<link rel='icon' type='image/svg+xml' href='../favicon.svg'>
+<meta property='og:title' content='教师免费AI工具周报 · 第26期 · 2026年12月18日 | 刘俊平'>
+<meta property='og:description' content='豆包免费送全国教师6个月会员（价值1053元）+教师工作台升级；DeepSeek 12/14升级V4.1-Flash-1214仍全免费；Kimi现行价更新、千问取消登录积分；ChatGPT/Claude教师版限美国K-12。附收费对比与门槛速查。'>
+<meta property='og:type' content='website'>
+<meta property='og:url' content='https://junping78.github.io/ai-pm/free/teacher-ai-weekly-report-26.html'>
+<meta property='og:image' content='https://junping78.github.io/ai-pm/og-image.png'>
+<meta property='og:image:width' content='1200'>
+<meta property='og:image:height' content='630'>
+<script async src='https://www.googletagmanager.com/gtag/js?id=G-ZWYYBYRN3S'></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-ZWYYBYRN3S');</script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", Arial, sans-serif;
+    background: #F7F5FB;
+    color: #2A2540;
+    line-height: 1.65;
+  }
+  .body-inner { padding: 24px 16px 60px; }
+  .page {
+    max-width: 1180px;
+    margin: 0 auto;
+    background: #FFFFFF;
+    border-radius: 18px;
+    box-shadow: 0 8px 40px rgba(83, 74, 183, 0.08);
+    overflow: hidden;
+  }
+
+  /* ====== 顶部 Header ====== */
+  .header {
+    background: linear-gradient(135deg, #534AB7 0%, #7B6FE0 60%, #9D8DE8 100%);
+    color: #fff;
+    padding: 38px 48px 34px;
+    position: relative;
+  }
+  .header::after {
+    content: "";
+    position: absolute;
+    right: -60px; top: -60px;
+    width: 220px; height: 220px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 50%;
+  }
+  .header-row {
+    display: flex; justify-content: space-between; align-items: flex-start;
+    flex-wrap: wrap; gap: 16px; position: relative; z-index: 1;
+  }
+  .header-title { font-size: 29px; font-weight: 700; letter-spacing: .5px; margin-bottom: 8px; }
+  .header-subtitle { font-size: 15px; opacity: .93; font-weight: 400; }
+  .header-meta { text-align: right; font-size: 14px; }
+  .header-meta .issue {
+    display: inline-block; background: rgba(255,255,255,.22);
+    padding: 4px 14px; border-radius: 16px; font-weight: 600; font-size: 13px; margin-bottom: 6px;
+  }
+  .header-meta .date { opacity: .95; }
+  .header-meta .week { opacity: .85; font-size: 12px; margin-top: 4px; }
+
+  /* ====== 主体 ====== */
+  .content { padding: 30px 48px 20px; }
+  .section-title {
+    font-size: 21px; font-weight: 700; color: #534AB7;
+    margin: 30px 0 6px; padding-left: 13px; border-left: 5px solid #534AB7; line-height: 1.3;
+  }
+  .section-desc { color: #6B6680; font-size: 13.5px; margin: 6px 0 16px; padding-left: 13px; }
+
+  /* ====== 本周速览（首屏三卡） ====== */
+  .flash-head {
+    display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap;
+    margin-bottom: 4px;
+  }
+  .flash-head h2 { font-size: 22px; color: #534AB7; font-weight: 700; }
+  .flash-head span { font-size: 13px; color: #837D99; }
+  .flash-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 16px; margin: 16px 0 8px;
+  }
+  .flash-card {
+    background: linear-gradient(160deg, #FFFDF6 0%, #FFF4DE 100%);
+    border: 1px solid #F0D89A; border-left: 5px solid #E0A33A;
+    border-radius: 14px; padding: 20px 22px;
+  }
+  .flash-card.green { background: linear-gradient(160deg,#F3FBF8 0%,#E1F4EC 100%); border-color:#A8D8C6; border-left-color:#0F6E56; }
+  .flash-card.blue  { background: linear-gradient(160deg,#F4F8FD 0%,#E3EEF9 100%); border-color:#A9C8E6; border-left-color:#185FA5; }
+  .flash-num {
+    display:inline-block; font-size: 11px; font-weight: 700; letter-spacing:.5px;
+    background:#B46A1B; color:#fff; padding: 2px 9px; border-radius: 7px; margin-bottom: 9px;
+  }
+  .flash-card.green .flash-num { background:#0F6E56; }
+  .flash-card.blue .flash-num { background:#185FA5; }
+  .flash-card h3 { font-size: 16.5px; color: #2A2540; margin-bottom: 8px; line-height:1.45; }
+  .flash-card p { font-size: 13.5px; color: #57516B; margin-bottom: 12px; }
+  .flash-so {
+    background: rgba(255,255,255,.75); border-radius: 9px; padding: 10px 13px;
+    font-size: 13.5px; font-weight: 600; color: #7A4A12; line-height:1.55;
+  }
+  .flash-card.green .flash-so { color:#0B5241; }
+  .flash-card.blue  .flash-so { color:#134A80; }
+  .flash-so b { display:block; font-size:11.5px; letter-spacing:1px; opacity:.75; font-weight:700; margin-bottom:3px; }
+
+  /* ====== Tab ====== */
+  .tab-wrap{display:flex;gap:8px;margin:26px 0 18px}
+  .tab-btn{flex:1;padding:14px;border:1px solid #d9d4ec;background:#fff;color:#534AB7;font-weight:600;font-size:15px;border-radius:10px;cursor:pointer;font-family:inherit;transition:all .15s}
+  .tab-btn:hover{background:#F3F1FB}
+  .tab-btn.active{background:#534AB7;color:#fff;border-color:#534AB7}
+  .tab-panel{display:none}
+  .tab-panel.active{display:block}
+
+  /* ====== 场景区块 ====== */
+  .scene { margin-bottom: 34px; }
+  .scene-hd {
+    display: flex; align-items: center; gap: 10px;
+    background: #F3F1FB; border-radius: 11px; padding: 13px 18px; margin-bottom: 6px;
+  }
+  .scene-hd .no {
+    width: 26px; height: 26px; border-radius: 50%; background: #534AB7; color: #fff;
+    font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex: none;
+  }
+  .scene-hd h3 { font-size: 17.5px; color: #3D3560; font-weight: 700; }
+  .scene-hint { font-size: 13px; color: #7A7490; padding: 0 4px 12px 20px; }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; }
+  .card {
+    border: 1px solid #E7E3F2; border-radius: 12px; padding: 16px 18px; background: #fff;
+    transition: box-shadow .18s, transform .18s;
+  }
+  .card:hover { box-shadow: 0 6px 20px rgba(83,74,183,.1); transform: translateY(-2px); }
+  .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 3px; }
+  .card-name { font-size: 16px; font-weight: 700; }
+  .card-name a { color: #185FA5; text-decoration: none; border-bottom: 1px dashed #9DC0E0; }
+  .card-name a:hover { color: #0E4A85; border-bottom-style: solid; }
+  .card-name.abroad a { color: #993C1D; border-bottom-color: #D9AB93; }
+  .card-name.abroad a:hover { color: #7A2E14; }
+  .card-vendor { font-size: 12px; color: #8B8599; margin-bottom: 8px; }
+  .card-desc { font-size: 13.5px; color: #4A4460; margin-bottom: 10px; }
+  .card-desc b { color: #2A2540; }
+  .card-limit {
+    font-size: 12.5px; color: #6B6680; background: #FAF9FD;
+    border-radius: 8px; padding: 8px 11px; line-height: 1.55;
+  }
+  .card-limit em { font-style: normal; color: #A32D2D; font-weight: 600; }
+  .card-limit i { font-style: normal; color: #0F6E56; font-weight: 600; }
+
+  .tag { display:inline-block; font-size:11px; font-weight:600; padding:2px 8px; border-radius:8px; color:#fff; white-space:nowrap; }
+  .t-free   { background:#0F6E56; }
+  .t-part   { background:#185FA5; }
+  .t-pay    { background:#A32D2D; }
+  .t-new    { background:#9D174D; }
+  .t-abroad { background:#993C1D; }
+  .t-gov    { background:#534AB7; }
+  .tags-line { display:flex; gap:5px; flex-wrap:wrap; justify-content:flex-end; }
+
+  /* ====== 动态列表 ====== */
+  .news-item {
+    border: 1px solid #E7E3F2; border-left: 4px solid #534AB7; border-radius: 11px;
+    padding: 17px 20px; margin-bottom: 14px; background: #FDFCFF;
+  }
+  .news-item.warn { border-left-color: #A32D2D; }
+  .news-item.good { border-left-color: #0F6E56; }
+  .news-item.edu  { border-left-color: #185FA5; }
+  .news-date { font-size: 12px; color: #8B8599; margin-bottom: 4px; }
+  .news-item h4 { font-size: 16.5px; color: #2A2540; margin-bottom: 8px; line-height:1.45; }
+  .news-item p { font-size: 13.8px; color: #4A4460; margin-bottom: 9px; }
+  .news-mean {
+    font-size: 13.5px; background: #F3F1FB; border-radius: 8px; padding: 9px 13px; color: #453B78; font-weight: 500;
+  }
+  .news-mean b { color: #534AB7; }
+
+  /* ====== 表格 ====== */
+  .table-wrap { overflow-x: auto; margin: 8px 0 6px; border-radius: 12px; border: 1px solid #E7E3F2; }
+  table { width: 100%; border-collapse: collapse; font-size: 13.2px; min-width: 720px; }
+  thead th { background: #534AB7; color: #fff; padding: 12px 13px; text-align: left; font-weight: 600; white-space: nowrap; }
+  tbody td { padding: 11px 13px; border-bottom: 1px solid #EEEBF7; vertical-align: top; }
+  tbody tr:nth-child(even) { background: #FBFAFE; }
+  tbody tr:last-child td { border-bottom: none; }
+  td.free-cell { color: #0F6E56; font-weight: 700; }
+  td.pay-cell  { color: #A32D2D; font-weight: 600; }
+
+  /* ====== 延伸阅读 / 底部 ====== */
+  .cta {
+    margin: 34px 0 8px; background: linear-gradient(135deg,#F3F1FB 0%,#EAE6F8 100%);
+    border: 1px solid #DDD7F0; border-radius: 14px; padding: 24px 26px;
+  }
+  .cta h3 { font-size: 18px; color: #534AB7; margin-bottom: 12px; }
+  .cta-links { display: grid; grid-template-columns: repeat(auto-fit,minmax(280px,1fr)); gap: 12px; }
+  .cta-link {
+    display: block; background: #fff; border: 1px solid #DDD7F0; border-radius: 11px;
+    padding: 14px 16px; text-decoration: none; color: #3D3560; font-size: 14px; font-weight: 600;
+    transition: all .15s;
+  }
+  .cta-link:hover { border-color: #534AB7; box-shadow: 0 4px 14px rgba(83,74,183,.12); }
+  .cta-link span { display: block; font-size: 12.5px; color: #7A7490; font-weight: 400; margin-top: 3px; }
+
+  .footer {
+    background: #2A2540; color: #B9B3CC; padding: 24px 48px; font-size: 12.5px; line-height: 1.8;
+  }
+  .footer b { color: #fff; }
+  .footer a { color: #B0A6EE; text-decoration: none; }
+
+  @media (max-width: 640px) {
+    .header { padding: 26px 20px 24px; }
+    .header-title { font-size: 22px; }
+    .header-meta { text-align: left; }
+    .content { padding: 22px 18px 14px; }
+    .footer { padding: 20px; }
+    .tab-btn { font-size: 13.5px; padding: 12px 6px; }
+    .flash-card { padding: 16px 17px; }
+  }
+  @media print {
+    body { background: #fff; }
+    .page { box-shadow: none; border-radius: 0; max-width: 100%; }
+    .tab-panel { display: block !important; }
+    .tab-wrap, .sticky-back { display: none !important; }
+    .card:hover { transform: none; box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="sticky-back" style="position:sticky;top:0;z-index:999;background:#534AB7;"><a href="../weekly-list.html" style="display:block;color:#fff;padding:11px 18px;font-size:14px;font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;text-decoration:none;font-weight:600;">← 返回教师周报列表</a></div>
+
+<div class="body-inner">
+<div class="page">
+
+  <!-- ============ Header ============ -->
+  <div class="header">
+    <div class="header-row">
+      <div>
+        <div class="header-title">教师免费AI工具周报</div>
+        <div class="header-subtitle">豆包给全国教师白送 6 个月会员（价值 1053 元），教师工作台同步升级；DeepSeek 12/14 换上新引擎，C 端依旧全免费；收费地图再核一遍，国外「教师免费」仍隔着一道身份门槛。三条讲清，拿走能用。</div>
+      </div>
+      <div class="header-meta">
+        <div class="issue">第 26 期</div>
+        <div class="date">2026年12月18日（星期五）</div>
+        <div class="week">覆盖周期：12月14日 – 12月20日</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="content">
+
+    <!-- ============ 本周速览 ============ -->
+    <div class="flash-head">
+      <h2>⚡ 本周速览</h2>
+      <span>只放三条最该知道的，看完就能走</span>
+    </div>
+
+    <div class="flash-grid">
+
+      <div class="flash-card">
+        <div class="flash-num">01 · 本期头条</div>
+        <h3>豆包工作给全国教师免费送 6 个月会员：价值 1053 元，含每月 68 元标准套餐等值额度 + 创作额度包，电脑端发口令「教师认证」就能领</h3>
+        <p>12 月 10 日，<b>豆包工作宣布面向全国教师免费赠送 6 个月教师专属会员，每人总价值 1053 元</b>，完成身份认证即可领取，活动持续至 <b>2027 年 1 月 31 日</b>。套餐含每月 68 元标准套餐等额额度（备课、教案、出题）+ 每月超百元创作额度包（Seedance 视频、Seedream 图片，可做教学视频与课件配图）。同日<b>教师工作台升级</b>：支持交互式课件、作业与作文批改、个性化出题，接入学科网、菁优网，并已落地北京四中、清华附中等 10 余所「AI 示范校」。<a href="https://www.thepaper.cn/newsDetail_forward_34670459" target="_blank">来源：澎湃新闻</a>。</p>
+        <div class="flash-so"><b>对老师意味着什么</b>期末季最实在的一羊毛，先领了再慢慢用。用<b>电脑版</b>豆包/豆包工作发口令「教师认证」，按指引完成认证即可，个人、团体认证都行；手机上找不到入口。注意活动 2027/1/31 截止、权益 6 个月，别只记「免费」忘了时限。</div>
+      </div>
+
+      <div class="flash-card green">
+        <div class="flash-num">02 · 免费窗口 · 模型升级</div>
+        <h3>DeepSeek 12/14 悄悄换新引擎 V4.1-Flash-1214，强化电脑操作与并行工具调用，C 端网页/App 仍完全免费；国家平台「用 AI」又添十几款工具</h3>
+        <p>12 月 14 日，DeepSeek 网页与 App 默认模型更新为 <b>V4.1-Flash-1214</b>，新版加强<b>自动操作电脑（Computer Use）与并行调用工具</b>，做多步骤任务更顺手；<b>aipricecompare 12/16 再核验：C 端无会员、无付费墙、无广告，全部免费</b>，收费只在开发者 API 侧（涨的也是 API 价，与老师无关）。同期国家智慧教育平台「人工智能教育—用 AI」板块<b>新增十几款官方工具</b>，其中「九章理科智能讲题」采用苏格拉底式启发讲解，针对数理化逐步诊断、不直接给答案，全国试用。<a href="https://aitoolsthisweek.com/is-deepseek-free" target="_blank">来源：AI Tools This Week</a>。</p>
+        <div class="flash-so"><b>对老师意味着什么</b>备课主力依旧零成本。复杂任务（读教材→出教案→变式题→评语）可先丢给新引擎跑；学生讲题想练思路，试国家平台的九章理科智能讲题，比直接搜答案更合适——仍要老师复核。</div>
+      </div>
+
+      <div class="flash-card blue">
+        <div class="flash-num">03 · 收费地图 · 门槛</div>
+        <h3>12/18 收费地图再核：DeepSeek、元宝、文心仍免费；Kimi 现行价月付 49–1399、年付折算更低，千问取消每日登录积分，豆包学生 38 元特惠 12/31 到期</h3>
+        <p>本周公开价格核验：<b>DeepSeek 无会员、元宝中国区无内购、文心核心功能免费</b>，备课四件套继续 0 元。已分层产品：<b>Kimi 官网现行价</b>月付 Go 49 / Plus 99 / Pro 199 / Max 699 / Ultra 1399 元，年付折算约 39/79/159/559/1119 元每月；<b>豆包</b>标准 68 / 加强 200 / 高级 500 元，学生认证标准套餐 38 元（一期至 <b>12/31</b>、认证有效 6 个月、电脑端办理）；<b>千问</b>11/1 起取消「每日登录赠积分」，改为新人 300 积分（3 个月）+ 每月 1 日 100 积分；智谱清言 VIP 79 / SVIP 229 元。国外侧，<b>ChatGPT/Claude 教师版免费至 2028 年</b>、Gemini 全教育版本免费，但均需美国 K-12 认证，国内老师拿不到；MagicSchool 每周约 20 次、Brisk 教师版免费、Gamma 400 credits 不刷新。</p>
+        <div class="flash-so"><b>对老师意味着什么</b>先按任务选免费工具，别急着开会员。豆包这波教师福利能顶半年，可当主力薅；Kimi 想省钱选年付、且额度池共用当月清零；千问白拿积分的时代结束，重度用户先看免费额度够不够。</div>
+      </div>
+
+    </div>
+
+    <!-- ============ Tab ============ -->
+    <div class="tab-wrap">
+      <button class="tab-btn active" onclick="switchTab(1)">🛠 拿来就用</button>
+      <button class="tab-btn" onclick="switchTab(2)">📰 本周动态</button>
+    </div>
+
+    <!-- ---------- Tab 1 ---------- -->
+    <div id="tab1" class="tab-panel active">
+
+      <div class="section-desc" style="padding-left:0;margin-bottom:20px;">
+        按你一周真实要干的五件事排的。每个场景先看第一张卡（是本场景的推荐首选），够用就走，不用看完。
+        标签说明：<span class="tag t-free">完全免费</span> 无门槛无限用 ·
+        <span class="tag t-part">部分免费</span> 有额度或功能限制 ·
+        <span class="tag t-abroad">需科学上网</span> 国外工具 ·
+        <span class="tag t-gov">官方</span> 教育部/省级平台 ·
+        <span class="tag t-new">本周新</span> 本期新增/变化
+      </div>
+
+      <!-- ① 备课提效 -->
+      <div class="scene">
+        <div class="scene-hd"><div class="no">1</div><h3>备课提效：找资料 · 写教案 · 做素材</h3></div>
+        <div class="scene-hint">目标：把"查资料 + 写教案 + 配素材"从 2 小时压到 20 分钟。本周重点：豆包工作白送教师半年会员并升级教师工作台；DeepSeek 换新引擎 V4.1-Flash-1214；国家平台「用 AI」新增十几款官方工具。</div>
+        <div class="grid">
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name"><a href="https://www.doubao.com" target="_blank">豆包工作 · 教师工作台</a></div>
+              <div class="tags-line"><span class="tag t-free">教师免费6个月</span><span class="tag t-new">本周新</span></div>
+            </div>
+            <div class="card-vendor">出品方：字节跳动</div>
+            <div class="card-desc">老师能拿来干什么：<b>本期最大福利</b>。12/10 起面向全国教师<b>免费送 6 个月专属会员（价值 1053 元）</b>：含每月 68 元标准套餐等额额度（备课、教案、出题）+ 每月超百元创作额度包（教学视频、课件配图）。教师工作台同步升级，支持<b>交互式课件、作业与作文批改、个性化出题</b>，接入学科网、菁优网，一键找教学素材。<a href="https://www.thepaper.cn/newsDetail_forward_34670459" target="_blank" style="color:#185FA5;">查看报道</a>。</div>
+            <div class="card-limit"><i>免费领 6 个月、活动至 2027/1/31</i>。<em>电脑版豆包/豆包工作发口令「教师认证」→ 按指引完成身份认证即可领取，个人/团体认证均可；手机端仅展示入口不能办理。认证有效 6 个月，到期按原价续扣需留意；创作额度包用于视频/图片生成，备课仍建议人工复核。</em></div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name"><a href="https://workbuddy.cn" target="_blank">腾讯 WorkBuddy（教育公益版）</a></div>
+              <div class="tags-line"><span class="tag t-free">认证免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：腾讯 SSV（可持续社会价值事业部）</div>
+            <div class="card-desc">老师能拿来干什么：<b>教育公益版 + 限免模型双路径</b>。教育公益版面向全国 K12 教师零成本开放，每位认证教师<b>每月 2000 额度、连续 12 个月</b>，额度每月 1 日自动补充；联合北大、北师大打包 <b>100+ 教育专家技能</b>（备课设计、课件设计、公开课打磨、分层教学、家校沟通）并内置 5 个课堂工具。上线一个月已覆盖 66 万名教师；另有部分地区教育局为全区教师统一配号。<b>混元 Hy4 flash 限免延至 2026/12/31</b>，12 月每日赠送免费额度。</div>
+            <div class="card-limit"><i>教师认证后 12 个月免费使用；Hy4 flash 在 12 月每日赠送免费额度</i>。<em>Hy4 flash 不是无限量：每日额度用尽可消耗积分续用，12/31 到期恢复积分计费；教育公益版经腾讯 SSV 官方公众号提交身份，约 3 个工作日开通，仅面向 K12 教师。</em>做公开课课件可先用限免模型，重要材料再切教育公益额度。</div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name"><a href="https://chat.deepseek.com" target="_blank">DeepSeek</a></div>
+              <div class="tags-line"><span class="tag t-free">完全免费</span><span class="tag t-new">12/14升级</span></div>
+            </div>
+            <div class="card-vendor">出品方：深度求索（幻方量化）</div>
+            <div class="card-desc">老师能拿来干什么：把课标条目直接改写成教学目标、生成分课时教案、给同一知识点写三种讲法，上传 PDF 教材章节提炼重点。<b>12/14 默认模型更新为 V4.1-Flash-1214</b>，加强自动操作电脑与并行工具调用，连续完成"读教材 → 出教案 + 变式题 + 评语"更顺手。</div>
+            <div class="card-limit"><i>网页与 App 全部免费</i>：聊天、传文件、联网搜索均<i>不限次数</i>，C 端无任何付费档。<em>aipricecompare 12/16 再确认完全免费、无付费套餐、无广告。涨的是开发者 API 价（按 token、高峰两倍），与老师无关；"算力账单"仅展示成本、不扣费。谨防第三方"DeepSeek 会员"套壳骗局，只从 chat.deepseek.com 进入。</em></div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name"><a href="https://yuanbao.tencent.com" target="_blank">腾讯元宝</a></div>
+              <div class="tags-line"><span class="tag t-free">完全免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：腾讯（混元 + DeepSeek 双模型）</div>
+            <div class="card-desc">老师能拿来干什么：直接生成 Word 教案、Excel 学情表、PPT 课件三件套并下载源文件，不用再复制粘贴排版。微信公众号内容可一键解析，做校本资源特别顺手。官方已明确"目前完全免费使用，暂无收费计划"。</div>
+            <div class="card-limit"><i>C 端至今未设付费版本</i>，全套文件生成能力免费、无次数上限。<em>官方未公示免费额度上限，重度使用可能排队；文件过大先拆分或转纯文本再传。</em>适合"要交电子稿"的场景。</div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name"><a href="https://yiyan.baidu.com" target="_blank">文心助手 / 文心一言</a></div>
+              <div class="tags-line"><span class="tag t-free">完全免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：百度</div>
+            <div class="card-desc">老师能拿来干什么：任务引擎 2.0 完全免费——从"一问一答"升级为"一次托付、持续交付"，能自主规划并端到端完成收集 → 加工 → 创作 → 交付。同步升级的"文心老师"AI 讲题，用动态板书 + 分层讲解 + 语音追问实现"边讲边画"，把抽象数理化讲成动画（数学作图已上线）。文心一言自 2025/4/1 起已全面免费并为存量付费用户退款。</div>
+            <div class="card-limit"><i>文心助手所有功能完全免费</i>，无订阅、无积分墙。适合"讲题可视化 + 长任务自动跑"，与 DeepSeek / 元宝互补。</div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name"><a href="https://basic.smartedu.cn" target="_blank">国家智慧教育平台 · 教师AI助手</a></div>
+              <div class="tags-line"><span class="tag t-gov">官方</span><span class="tag t-free">完全免费</span><span class="tag t-new">工具扩容</span></div>
+            </div>
+            <div class="card-vendor">出品方：教育部（集成九章爱学老师版）</div>
+            <div class="card-desc">老师能拿来干什么："个性化在线教学服务平台"入口内含教师AI助手，覆盖智能备课、课堂教学、双师课堂、课后服务四大板块，可下载 <b>NineClaw（九章龙虾）桌面超级智能体</b>，教学资料留本机、沙箱隔离。<b>本周「人工智能教育—用 AI」板块新增十几款官方工具</b>，含九章理科智能讲题（苏格拉底式启发讲题、逐步诊断不直接给答案、全国试用）。注册即赠最长 1 年会员，精品题库与课件可下载。</div>
+            <div class="card-limit"><i>教师实名注册后全部免费</i>，平台资源合规可放心用于评优督导。<em>经国家平台账号登录九章爱学，新账号可领最长 1 年免费会员；NineClaw 桌面版需从平台客户端下载、适配 Windows；敏感学情资料优先本地沙箱。</em>AI 素养框架明确要求"用好国家智慧教育平台"。</div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name"><a href="https://basic.sc.smartedu.cn" target="_blank">四川AI助教</a></div>
+              <div class="tags-line"><span class="tag t-gov">省级公益</span><span class="tag t-free">完全免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：四川省教育信息化与大数据中心（教育厅民生实事"天府云教"核心应用）</div>
+            <div class="card-desc">老师能拿来干什么：面向全省中小学教师免费开放。设三大核心板块——<b>AI教学空间</b>（智能备授课、AI备课、智能组卷、AI百宝箱）、<b>AI课堂分析</b>（上传课堂视频智能标注切片、生成循证教研报告）、<b>智能体广场</b>（五类场景智能体）。外省老师可关注本省智慧教育平台是否跟进同类官方 AI 助教。</div>
+            <div class="card-limit"><i>全省中小学教师用已有"四川省中小学智慧教育平台"账号直接激活绑定即可</i>；支持微信/钉钉/智教中国/支付宝等多种快捷登录。<em>外省暂不可用。</em></div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name abroad"><a href="https://www.magicschool.ai" target="_blank">MagicSchool</a></div>
+              <div class="tags-line"><span class="tag t-abroad">需科学上网</span><span class="tag t-part">教师免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：MagicSchool AI</div>
+            <div class="card-desc">老师能拿来干什么：<b>80+ 个教师工具</b>集中完成教案、量表、测验、作业反馈与家校邮件，适合不想反复写提示词的老师。免费教师计划（Forever Free）长期可用，12 月核验口径为<b>每周约 20 次 AI 生成 + 每周 5 张图</b>，另有 Raina 聊天助手；Plus 约 8.33 美元/月（年付）。位列 FERPA/COPPA/GDPR 合规、隐私评级较高的教师工具。</div>
+            <div class="card-limit"><i>教师免费计划可用，但每周生成次数有限</i>。<em>仅需科学上网，邮箱注册即可，无美国 K-12 身份限制；免费版不等于无限量。学生数据先脱敏，课堂使用前按学校规定审核。</em></div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name"><a href="https://www.feixianglaoshi.com" target="_blank">飞象老师</a></div>
+              <div class="tags-line"><span class="tag t-gov">官方</span><span class="tag t-free">完全免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：飞象（央馆合作 AI 教学工具 · 国家平台官方工具之一）</div>
+            <div class="card-desc">老师能拿来干什么：国家中小学智慧教育平台 AI 教育板块官方工具之一，覆盖备课、课堂互动、作业批改、学情分析，尤其擅长把知识点拆成互动课件和分层练习。<b>3.0 版本支持一句话生成可运行、可迭代、可直接进课堂的教育应用</b>。</div>
+            <div class="card-limit"><i>经国家平台免费使用，无需额外付费</i>。</div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name"><a href="https://www.qianwen.com" target="_blank">千问（原通义千问）</a></div>
+              <div class="tags-line"><span class="tag t-part">部分免费</span><span class="tag t-new">规则变化</span></div>
+            </div>
+            <div class="card-vendor">出品方：阿里巴巴</div>
+            <div class="card-desc">老师能拿来干什么：长文档解析强，适合啃教参、政策文件、教研材料。中文写作语感稳，写教研总结和公开课稿子比较省改。网页入口为 www.qianwen.com；<b>Qwen3.8 系列（flash/free/max）限时免费试用中</b>；9/9 上线"千问教育计划"，师生认证后 6 个月半价（高级 9.9 / 精英 25 元每月）。</div>
+            <div class="card-limit"><i>个人网页/App 端基础对话、写作、长文档解析全部免费</i>。<em>11/1 起取消"每日登录赠积分"，改为新人 300 积分（3 个月有效）+ 每月 1 日再送 100 积分；"办公助理"会员：高级 19/精英 49/旗舰 128 元每月；教育计划师生认证连续 6 个月半价，需在 App 主对话输入"我要领取教育优惠"并经芝麻信用核验，12 月核验仍有效。</em></div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name"><a href="https://jiuzhanglaoshi.com/" target="_blank">九章老师 2.0（原九章爱学老师版）</a></div>
+              <div class="tags-line"><span class="tag t-free">教师版免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：好未来（学而思）</div>
+            <div class="card-desc">老师能拿来干什么：<b>好未来旗下中小学教师专用 AI 助手</b>。2.0（11/24 升级，定位"智能教研组"）将 170+ 教学智能体整合为<b>题库组卷、学科资源、班级资料、个人云盘、教师应用</b>五大工作台；接入约 <b>5000 万道对标新课标的精品题</b>；技能广场一键安装教案/作业/教学计划，MCP 广场接入教研云题库；桌面版本地运行、独立沙箱。服务教师已超 30 万。</div>
+            <div class="card-limit"><i>教师版核心功能免费开放</i>，累计服务教师超 30 万。<em>三层记忆（长期偏好/上下文/固定流程）让工具越用越贴合个人习惯；涉及真实学生姓名、成绩、家长信息，仍应按学校规定脱敏并只在审核过的设备/账号中使用。</em></div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name abroad"><a href="https://notebooklm.google.com" target="_blank">Gemini Notebook（原 NotebookLM）</a></div>
+              <div class="tags-line"><span class="tag t-abroad">需科学上网</span><span class="tag t-part">部分免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：Google</div>
+            <div class="card-desc">老师能拿来干什么：<b>只根据你上传的材料回答，几乎不会编造</b>。把教材章节 PDF + 课标文件一起传进去，生成学习单、提纲、测验题，每句话都能点回原文核对。还能把一章内容变成两人对谈的音频，课前放给学生听。2026 年 7 月由 NotebookLM 更名 Gemini Notebook，新增"老师把笔记本分享给学生、学生可复制个性化"。</div>
+            <div class="card-limit"><i>免费额度较宽松</i>：100 个笔记本、每本 50 个来源，按算力限额<b>约每 5 小时刷新</b>。<em>Google 官方确认 Gemini 与 Gemini Notebook 对所有 Workspace for Education 版本免费（2.5 Pro + LearnLM 模型、数据不用于训练），需学校账号由管理员开通；教师个人账号不受影响，仅需科学上网、Google 账号即可登录备课。</em></div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name"><a href="https://metaso.cn" target="_blank">秘塔AI搜索</a></div>
+              <div class="tags-line"><span class="tag t-free">完全免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：秘塔科技</div>
+            <div class="card-desc">老师能拿来干什么：找教学案例、政策原文、学科前沿素材。每条结论都带来源链接，"引用了什么"一目了然，做课题和论文时能省下大量溯源时间——本周查 AI 素养框架原文、豆包教师福利规则，用它搜很省事。</div>
+            <div class="card-limit"><i>无需登录即可使用，基础检索完全免费</i>，支持学术模式与文库模式。</div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name abroad"><a href="https://code.org/hourofai" target="_blank">CodeAI「Hour of AI」活动库</a></div>
+              <div class="tags-line"><span class="tag t-abroad">需科学上网</span><span class="tag t-free">完全免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：CodeAI（原 Code.org，非营利组织）· NASA/乐高教育/Common Sense Media 等共建</div>
+            <div class="card-desc">老师能拿来干什么：<b>Hour of AI 2026</b> 面向 3-12 年级上线 <b>250+ 个免费短活动</b>，主题"Start Building"——3-8 年级用 Quest Builder 从图像、世界到代码亲手搭游戏，9-12 年级用 AI Makerspace 以 AI 为共创者开发 Web 应用。<b>一个活动就是一节课</b>，是 AI 通识课"凑课时、找活动"的现成素材库。</div>
+            <div class="card-limit"><i>活动全部免费、无需付费</i>；<em>需科学访问，内容以英文为主，可用元宝/DeepSeek 生成中英对照导读后再进课堂。</em>配套福利：Microsoft Elevate 30 分钟免费教师培训课程，完成即得"Hour of AI Educator"认证。</div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name"><a href="https://www.zhida.ai" target="_blank">知达AI 助教</a></div>
+              <div class="tags-line"><span class="tag t-part">部分免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：温州中津先进科技研究院</div>
+            <div class="card-desc">老师能拿来干什么：K12 垂类平台，覆盖"教—学—评—管"全链路。填空式交互，不会写提示词也能出教案；支持上传本校模板做风格匹配，数理化公式原生渲染不乱码。</div>
+            <div class="card-limit">已迭代至 4.0 版本，<i>基础功能免费增值模式</i>，PC 网页 / App / 微信小程序三端可用。</div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ② 出卷出题 -->
+      <div class="scene">
+        <div class="scene-hd"><div class="no">2</div><h3>出卷出题：自动出题 · 智能组卷 · 错题整理</h3></div>
+        <div class="scene-hint">目标：一套单元测验从"翻教辅两小时"变成"十分钟成稿"。要"题目权威"选组卷网，要"灵活定制"选大模型；豆包教师会员本期可白拿 6 个月。</div>
+        <div class="grid">
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name"><a href="https://zujuan.xkw.com" target="_blank">组卷网（学科网）</a></div>
+              <div class="tags-line"><span class="tag t-part">部分免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：学科网（北京）股份有限公司</div>
+            <div class="card-desc">老师能拿来干什么：千万级真题库，覆盖小初高全学段全学科、多教材版本。支持 AI 组卷、知识点选题、章节选题、<b>拍照组卷、细目表组卷</b>。手机拍答题卡即可批改并出学情报告。豆包教师工作台本期也已接入学科网资源。</div>
+            <div class="card-limit"><i>注册后基础组卷与下载有免费额度</i>，<em>高频下载、部分名校卷与解析包需要会员</em>。适合"要真题、要权威"的正式考试。</div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name"><a href="https://chat.deepseek.com" target="_blank">DeepSeek（出题用法）</a></div>
+              <div class="tags-line"><span class="tag t-free">完全免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：深度求索</div>
+            <div class="card-desc">老师能拿来干什么：给它"年级 + 知识点 + 题型配比 + 难度分布 + 题量"，直接出卷并附解析。<b>最强的是变式题</b>——把学生错的那道题丢进去，让它生成 5 道同类变式，第二天当堂练。新引擎 V4.1-Flash-1214 多步任务更稳。</div>
+            <div class="card-limit"><i>不限次数，完全免费</i>。<em>提醒：数理化答案务必人工复核一遍，大模型偶有计算失误。</em></div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name"><a href="https://www.zhida.ai" target="_blank">知达AI · 智能出题</a></div>
+              <div class="tags-line"><span class="tag t-part">部分免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：中津先进科技研究院</div>
+            <div class="card-desc">老师能拿来干什么：基于学科知识图谱按难度比例秒级生成分层试卷，<b>自动带知识点溯源与易错点标注</b>，可导出 Word 直接打印。适合做 A/B/C 三层作业。</div>
+            <div class="card-limit"><i>免费增值模式，基础出题可用</i>。支持理化公式原生渲染，导出后不用重排版。</div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name"><a href="https://www.doubao.com" target="_blank">豆包</a></div>
+              <div class="tags-line"><span class="tag t-part">部分免费</span><span class="tag t-free">教师免费6个月</span></div>
+            </div>
+            <div class="card-vendor">出品方：字节跳动</div>
+            <div class="card-desc">老师能拿来干什么：出题、改题干、把枯燥题目改成情境化题目（低年级尤其有效）。语音输入顺，走路时口述需求，回办公室就能看到初稿。<b>本期教师认证可免费领 6 个月标准套餐等值额度 + 创作额度</b>，出题、做课件额度更宽裕。</div>
+            <div class="card-limit"><i>基础聊天、写作、基础绘图免费；教师认证再送 6 个月会员权益</i>。<em>标准版 68/加强版 200/专业版 500 元/月，学生认证 38 元/月（一期至 12/31、认证有效 6 个月、电脑端办理）；专家模式、高清生图、长文档解析有额度限制。</em></div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name"><a href="https://www.jiangbang.com" target="_blank">匠邦AI</a></div>
+              <div class="tags-line"><span class="tag t-part">部分免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：匠邦（教师垂类）</div>
+            <div class="card-desc">老师能拿来干什么：智能出题组卷 + <b>批量批改作文</b> + 多维学情分析一条龙，覆盖幼儿园到高校全学段。还有课堂卡牌点名等互动小工具，公开课能用上。</div>
+            <div class="card-limit"><i>核心功能免费开放</i>，支持一键导出 Word / PPT。移动端为主，适合课间零碎时间处理。</div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name abroad"><a href="https://quizizz.com" target="_blank">Quizizz AI / Wayground</a></div>
+              <div class="tags-line"><span class="tag t-abroad">需科学上网</span><span class="tag t-part">部分免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：Quizizz Inc.（逐步过渡为 Wayground）</div>
+            <div class="card-desc">老师能拿来干什么：把一段文字或一个主题秒变互动答题游戏，学生手机扫码就能参与，实时出正确率排行。<b>课堂气氛工具，比纸质小测参与度高得多。</b>12 月核验：教师免费版（Basic）约 20 个存储活动、每月约 10 个 AI credits。</div>
+            <div class="card-limit"><i>教师免费版可创建并发布测验、查看基础报告</i>。<em>仅需科学上网，邮箱注册即可，无需美国身份认证。</em></div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name"><a href="https://www.zuoyebang.com/teacher" target="_blank">作业帮老师版</a></div>
+              <div class="tags-line"><span class="tag t-free">认证免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：作业帮（中小学老师专属）</div>
+            <div class="card-desc">老师能拿来干什么：班级作业自动批改、AI 学情分析、海量题库，覆盖数学、英语等学科。完成教师身份认证 + 新手任务（建班、邀请学生、布置作业）即领<b>整整 1 年教师版会员</b>，班主任和主科老师尤其省心。</div>
+            <div class="card-limit"><i>教师版核心功能免费，认证 + 新手任务领 1 年会员</i>。<em>仅限中小学在职老师，需用老师版 App（非学生版）完成认证。</em></div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ③ PPT/课件 -->
+      <div class="scene">
+        <div class="scene-hd"><div class="no">3</div><h3>PPT / 课件制作：从一句话到能上课的成品</h3></div>
+        <div class="scene-hint">目标：把"做课件"从熬夜活变成半小时活。国内首选元宝（免费无限）、豆包教师版（白送半年）；要好看选 Gamma（注意免费额度一次性不刷新），要合规选国家平台/九章。</div>
+        <div class="grid">
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name"><a href="https://yuanbao.tencent.com" target="_blank">腾讯元宝 · PPT生成</a></div>
+              <div class="tags-line"><span class="tag t-free">完全免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：腾讯混元</div>
+            <div class="card-desc">老师能拿来干什么：输入课题直接出可下载的 .pptx 源文件，回本地用 WPS/Office 随便改。<b>目前国内唯一"不限次数免费出 PPT 源文件"的主流产品</b>，这条是本期最省钱的一条。</div>
+            <div class="card-limit"><i>永久免费、无次数上限</i>。生成 Word 教案、Excel 表格同样免费。</div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name"><a href="https://kimi.moonshot.cn" target="_blank">Kimi PPT（K3 旗舰）</a></div>
+              <div class="tags-line"><span class="tag t-part">部分免费</span><span class="tag t-pay">额度紧</span></div>
+            </div>
+            <div class="card-vendor">出品方：月之暗面</div>
+            <div class="card-desc">老师能拿来干什么：长文档转 PPT 是它的强项，把一整份教参丢进去能自动提炼成结构清晰的课件大纲。旗舰模型 <b>K3.1 Pro</b>（开放权重、1M 上下文，加强编程/3D/长程 Agent）审美在国产里偏上乘。<b>官网现行价</b>月付 Go 49/Plus 99/Pro 199/Max 699/Ultra 1399 元，年付折算约 39/79/159/559/1119 元每月。</div>
+            <div class="card-limit"><em>国内免费版无限基础聊天、上传文件、联网搜索，但深度研究、PPT、网站部署等共用月度额度池、当月清零不结转</em>。<i>高峰限流优先会员；Go 档不含 Kimi Code。</i>建议：<i>免费版够日常提问与文档摘要，PPT/深度研究留给最重要的公开课</i>。</div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name"><a href="https://zhiwen.xfyun.cn" target="_blank">讯飞智文</a></div>
+              <div class="tags-line"><span class="tag t-part">部分免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：科大讯飞</div>
+            <div class="card-desc">老师能拿来干什么：一句话生成 PPT 和 Word 双格式，中文模板贴合国内公开课审美（不会出现满屏英文占位符）。教育行业模板较全。</div>
+            <div class="card-limit"><i>注册即赠免费额度，基础生成与导出可用</i>。<em>高级模板与批量导出需要会员。</em></div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name abroad"><a href="https://gamma.app" target="_blank">Gamma</a></div>
+              <div class="tags-line"><span class="tag t-abroad">需科学上网</span><span class="tag t-part">部分免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：Gamma Tech</div>
+            <div class="card-desc">老师能拿来干什么：审美天花板。一句话生成结构完整、排版专业的演示文稿，还能直接做成可交互网页。<b>参加教学比赛、做汇报讲座时明显加分。</b>注意：默认会用你的账户内容训练 AI 模型，介意的话在设置里关闭。<b>本期核验：免费账户约 400 credits 一次性发放、不每月刷新，单次生成最多 10 页，导出带水印。</b></div>
+            <div class="card-limit"><i>注册赠约 400 credits，生成一份约消耗 40</i>，但<b>用尽不补</b>。<em>仅需科学上网，邮箱注册即可；Plus 约 9 美元/月（每月 1500 credits、单次最多 100 页）。要稳定出长课件建议备一个国内免费替代（元宝 / 讯飞智文）。</em></div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name abroad"><a href="https://www.canva.cn/education/" target="_blank">Canva 可画 · 教育版</a></div>
+              <div class="tags-line"><span class="tag t-part">教师认证免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：Canva</div>
+            <div class="card-desc">老师能拿来干什么：课件、学习单、班级海报、奖状、家长会展板。模板拖拽即用，"不会设计也能做出像样的东西"，是美术功底不足老师的救命工具。<b>对全球通过验证的 K-12 及高等教育教师 100% 免费</b>（非国家限制，国内可直注 canva.cn），学生经教师邀请即可加入；官方声明不用教育内容训练 AI。</div>
+            <div class="card-limit"><i>通过教师身份认证后可免费使用教育版素材与 AI 功能</i>。<em>认证需提供在职证明或学校邮箱，审核约 1–3 个工作日；免费版每月含约 20 次标准 AI 使用。</em>国内有中文站可直接访问。</div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name abroad"><a href="https://slidesgo.com/ai-presentations" target="_blank">Slidesgo AI</a></div>
+              <div class="tags-line"><span class="tag t-abroad">需科学上网</span><span class="tag t-part">部分免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：Freepik Company</div>
+            <div class="card-desc">老师能拿来干什么：教育类模板库极大（分学段、分学科），AI 生成后可直接导出 Google Slides 或 PowerPoint 继续编辑。低年级卡通风模板尤其多。</div>
+            <div class="card-limit"><i>免费账户每天有若干次 AI 生成额度</i>，模板可免费下载（需保留署名）。<em>仅需科学上网。</em></div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ④ 英语教学 -->
+      <div class="scene">
+        <div class="scene-hd"><div class="no">4</div><h3>英语教学专项：口语 · 作文批改 · 听力材料</h3></div>
+        <div class="scene-hint">目标：把英语老师最耗时的"批作文 + 找分级材料"外包出去。核心推荐：Diffit（分级阅读）+ 大模型（批改）。</div>
+        <div class="grid">
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name abroad"><a href="https://diffit.me" target="_blank">Diffit</a></div>
+              <div class="tags-line"><span class="tag t-abroad">需科学上网</span><span class="tag t-part">部分免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：Diffit Inc.</div>
+            <div class="card-desc">老师能拿来干什么：<b>一篇文章瞬间变成三个难度版本</b>。贴一段文本、一个网址或一个主题，它给回分级阅读材料 + 词汇表 + 理解题。班里读写水平差两三个年级时，这一个工具就把分层备课解决了。<b>教师免费计划（Basic）长期可用</b>，Premium 仍为 14.99 美元/月（149.99 美元/年）。</div>
+            <div class="card-limit"><i>免费版（Basic）即可生成分级正文、词汇表和问题，并导出 PDF</i>。<em>导出到 Google Docs/Slides/Forms、标准对齐属高级版；免费内容仅保留 90 天，做长期素材库需留意。</em></div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name abroad"><a href="https://www.briskteaching.com" target="_blank">Brisk Teaching</a></div>
+              <div class="tags-line"><span class="tag t-abroad">需科学上网</span><span class="tag t-free">免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：Brisk Teaching</div>
+            <div class="card-desc">老师能拿来干什么：Chrome 插件，<b>直接在 Google Docs 里给学生作文写批注</b>，不用复制粘贴来回倒腾。能按你自定的评分量表逐条给意见，还能查看修订历史判断是否复制粘贴。<b>教师免费计划（Educator Free）含 20+ AI 工具</b>，被 1 万多个学区使用、Common Sense 隐私评级 95%。</div>
+            <div class="card-limit"><i>免费教师版开放 20+ 工具</i>，覆盖分级、出题、批改草稿三件常规活。<em>仅支持 Chrome 桌面端，手机/iPad 用不了；部分新工具属 Brisk Pro。仅需科学上网，无国家限制。</em></div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name abroad"><a href="https://twee.com" target="_blank">Twee</a></div>
+              <div class="tags-line"><span class="tag t-abroad">需科学上网</span><span class="tag t-part">部分免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：Twee（语言教学垂类）</div>
+            <div class="card-desc">老师能拿来干什么：专为英语老师做的。<b>把一条 YouTube 视频直接变成一节听力课</b>——自动出对话、填空、讨论题、词汇练习。省掉自己扒素材的时间。</div>
+            <div class="card-limit"><i>免费版每月 20 次文本生成 + 10 次媒体生成</i>。<em>媒体额度消耗最快，一节视频听力课可能吃掉两三次；Pro 11.95 美元/月（年付 7.49）。</em></div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name"><a href="https://chat.deepseek.com" target="_blank">DeepSeek / 元宝（作文批改用法）</a></div>
+              <div class="tags-line"><span class="tag t-free">完全免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：深度求索 / 腾讯</div>
+            <div class="card-desc">老师能拿来干什么：把学生作文拍照或粘贴进去，给一句提示词——"按中考评分标准从内容、结构、语言、书写四维打分，指出三处最该改的地方，用鼓励口吻写 80 字评语"。<b>一个班的评语从两小时变成二十分钟。</b></div>
+            <div class="card-limit"><i>完全免费、不限次数</i>，中英文作文都能批。<em>建议：分数只作参考，最终等第仍由老师把关；涉及学生姓名等信息请先脱敏。</em></div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name"><a href="https://www.pigai.org" target="_blank">批改网</a></div>
+              <div class="tags-line"><span class="tag t-part">部分免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：北京次序科技</div>
+            <div class="card-desc">老师能拿来干什么：国内老牌英语作文自动批改平台，按班级布置、学生在线提交、系统即时给分并逐句指错。<b>对接中高考评分维度，数据留痕方便做教学分析。</b></div>
+            <div class="card-limit"><i>教师建班与基础批改免费</i>。<em>高级学情报表、部分校级功能需学校采购。</em></div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name"><a href="https://www.qupeiyin.cn" target="_blank">英语趣配音</a></div>
+              <div class="tags-line"><span class="tag t-free">认证免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：英语趣配音（少儿/英语口语）</div>
+            <div class="card-desc">老师能拿来干什么：AI 辅助口语教学、智能纠音、海量配音素材，带学生练口语特别好用。完成教师认证后<b>自动升级 AI SVIP</b>，班级作业前 5 名学生可免费 AI 评分；非英语老师也能领 3 个月会员。</div>
+            <div class="card-limit"><i>教师认证即解锁 AI SVIP 全部权益</i>，无需付费。<em>入口：英语趣配音 App → 我的 → 教师认证，上传教师资格证即可。</em></div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name"><a href="https://www.elsaspeak.com" target="_blank">ELSA Speak</a></div>
+              <div class="tags-line"><span class="tag t-part">部分免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：ELSA Corp.</div>
+            <div class="card-desc">老师能拿来干什么：AI 逐音标纠正发音，给学生做口语打卡任务用。可以自己录一段范读让学生跟读对比，比"我念一遍你们跟一遍"有反馈得多。</div>
+            <div class="card-limit"><i>免费版每天有限次数的发音评测</i>。<em>完整课程与详细报告需订阅。</em>国内可直接下载，无需科学上网。</div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ⑤ 科研办公 -->
+      <div class="scene">
+        <div class="scene-hd"><div class="no">5</div><h3>科研 · 办公协作：文献 · 表格 · 会议纪要</h3></div>
+        <div class="scene-hint">目标：把课题、教研、开会这些"非教学但必须做"的事压缩掉。本期注意千问取消每日登录积分，办公类收费继续扩张，请看清免费替代路线。</div>
+        <div class="grid">
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name"><a href="https://lingxi.wps.cn" target="_blank">WPS AI（灵犀）</a></div>
+              <div class="tags-line"><span class="tag t-pay">已收费</span></div>
+            </div>
+            <div class="card-vendor">出品方：金山办公</div>
+            <div class="card-desc">老师能拿来干什么：在 WPS 文档/表格里直接调 AI 改稿、做表、写纪要，不用切换软件。<b>认证教师可领 3 个月 WPS AI 体验卡（长期有效至 2027.12.31）</b>。</div>
+            <div class="card-limit"><em>专业版 8月3日 正式收费：标准版 48 元/月含 5000 灵点。</em><i>日常替代路线：内容在 DeepSeek / 元宝生成 → 粘回 WPS 排版，零成本。</i></div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name"><a href="https://www.tongyi.com" target="_blank">千问 · 办公助理</a></div>
+              <div class="tags-line"><span class="tag t-pay">部分收费</span><span class="tag t-new">规则变化</span></div>
+            </div>
+            <div class="card-vendor">出品方：阿里巴巴</div>
+            <div class="card-desc">老师能拿来干什么：办公助理可连接备忘录、日历、邮件，操作电脑和浏览器，调用多种 Skill 自主完成多步骤任务，直接交付网页、应用、PPT、Word、Excel 等文件。<b>适合"要 AI 真的替我跑流程"的重办公场景。</b>9/9"千问教育计划"对师生半价，是重度用户的省钱窗口。</div>
+            <div class="card-limit"><em>办公助理会员：高级 19元/月（包年200）、精英 49元/月（包年568）、旗舰 128元/月（包年1499）。11/1 起取消每日登录赠积分，改新人 300 积分（3 个月）+ 每月 1 日 100 积分。</em><i>日常备课用免费版即可，不必为它付费。</i></div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name"><a href="https://tingwu.aliyun.com" target="_blank">通义听悟</a></div>
+              <div class="tags-line"><span class="tag t-part">部分免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：阿里云</div>
+            <div class="card-desc">老师能拿来干什么：教研会、家长会、听课记录一键转文字并自动分段总结、提取待办。<b>把自己的课录下来传进去，能看到自己一节课说了多少废话——这是最有效的教学反思工具。</b></div>
+            <div class="card-limit"><i>新用户赠送较大免费转写时长，日常够用</i>。<em>超出后按时长计费或购买会员。</em></div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name"><a href="https://meeting.tencent.com" target="_blank">腾讯会议 · AI 小助手</a></div>
+              <div class="tags-line"><span class="tag t-part">部分免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：腾讯</div>
+            <div class="card-desc">老师能拿来干什么：线上教研、网络公开课自动生成纪要与发言摘要，会后直接发群里，不用再安排人做记录。</div>
+            <div class="card-limit"><i>个人版有免费体验额度</i>。<em>完整 AI 能力需会员或企业版；不少学校已统一采购，先问问信息中心。</em></div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name"><a href="https://metaso.cn" target="_blank">秘塔AI搜索 · 学术模式</a></div>
+              <div class="tags-line"><span class="tag t-free">完全免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：秘塔科技</div>
+            <div class="card-desc">老师能拿来干什么：写课题申报书、教研论文时找文献与数据支撑。学术模式检索中文期刊，结论逐条带出处，<b>避免"AI 编参考文献"这个最致命的坑。</b></div>
+            <div class="card-limit"><i>免费无门槛使用</i>，支持导出脑图与大纲。</div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name"><a href="https://x.elearning.cnki.net" target="_blank">知网研学</a></div>
+              <div class="tags-line"><span class="tag t-part">部分免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：同方知网</div>
+            <div class="card-desc">老师能拿来干什么：文献管理 + AI 辅助阅读 + 自动生成参考文献格式。做课题结题报告时，引用格式不用再手工调。</div>
+            <div class="card-limit"><i>基础文献管理与笔记功能免费</i>。<em>全文下载需机构或个人订阅——先确认学校是否已购买知网权限。</em></div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name"><a href="https://www.camscanner.com" target="_blank">扫描全能王</a></div>
+              <div class="tags-line"><span class="tag t-free">认证免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：合合信息（CS 扫描）</div>
+            <div class="card-desc">老师能拿来干什么：扫描试卷、去手写痕迹、转 Word、PDF 编辑——备课整理资料、把学生纸质作业电子化都用得上。教师资格证认证后<b>免费领 1 年高级会员</b>，解锁 AI 扫描、PDF 编辑等常用功能。</div>
+            <div class="card-limit"><i>教师认证即领 1 年高级会员</i>，无需付费。<em>入口：扫描全能王 App 搜"教师认证"，上传教师资格证或工作证即可。</em></div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <div class="card-name abroad"><a href="https://consensus.app" target="_blank">Consensus</a></div>
+              <div class="tags-line"><span class="tag t-abroad">需科学上网</span><span class="tag t-part">部分免费</span></div>
+            </div>
+            <div class="card-vendor">出品方：Consensus NLP</div>
+            <div class="card-desc">老师能拿来干什么：用一句话提问，它从学术论文里给出"支持/反对"的证据分布。做教育研究时，能快速判断"某种教法到底有没有实证支持"。</div>
+            <div class="card-limit"><i>免费版每月有一定次数的智能摘要额度</i>。<em>仅需科学上网，邮箱注册即可。</em></div>
+          </div>
+
+        </div>
+      </div>
+
+    </div><!-- /tab1 -->
+
+    <!-- ---------- Tab 2 ---------- -->
+    <div id="tab2" class="tab-panel">
+
+      <div class="section-title">本周行业大事详解</div>
+      <div class="section-desc">按"和老师的相关度"排序，每条最后一行都写清楚了这事对你的实际影响。</div>
+
+      <div class="news-item good">
+        <div class="news-date">2026年12月10日 · 字节跳动 / 澎湃新闻（本期头条 · 教师福利）</div>
+        <h4>豆包工作面向全国教师免费送 6 个月会员（价值 1053 元），教师工作台同步升级：交互式课件、作业批改、个性化出题，接入学科网、菁优网</h4>
+        <p>12 月 10 日，豆包工作宣布面向全国教师免费赠送为期 <b>6 个月的教师专属会员套餐，总价值 1053 元</b>，完成身份认证即可领取，<b>活动持续至 2027 年 1 月 31 日</b>。套餐包含每月 68 元标准套餐等价额度（备课、教案、出题）与每月价值超百元的创作额度包（Seedance 视频、Seedream 图片，用于教学视频与课件配图）。领取方式：在豆包或豆包工作<b>电脑版</b>发送口令"教师认证"，按指引完成认证，个人与团体认证均可。同日教师工作台升级：<b>批量批改并在作业原图标注、生成学情汇总、自定义评分标准批作文、自然语言生成可拖动可点击的交互式课件</b>，接入学科网、菁优网；已落地北京四中、清华附中等 10 余所"AI 示范校"，并将与北京西城区教育研修学院开展教师 AI 素养提升行动。<a href="https://www.thepaper.cn/newsDetail_forward_34670459" target="_blank">来源：澎湃新闻</a>。</p>
+        <div class="news-mean"><b>对老师意味着什么：</b>期末季最实在的羊毛，先领再慢慢用——电脑上发口令"教师认证"即可，别用手机找入口。留意两点：权益 6 个月、活动 2027/1/31 截止；创作额度用于视频/图片，交互式课件与批改结果仍要老师复核后再进课堂。</div>
+      </div>
+
+      <div class="news-item edu">
+        <div class="news-date">2026年12月14–16日 · DeepSeek / 各价格追踪站（模型升级 · 免费确认）</div>
+        <h4>DeepSeek 默认模型更新为 V4.1-Flash-1214：强化电脑操作与并行工具调用，C 端仍完全免费无付费墙；国家平台「用 AI」新增十几款官方工具</h4>
+        <p>12 月 14 日起，DeepSeek 网页与 App 默认模型更新为 <b>V4.1-Flash-1214</b>，新版重点加强<b>自动操作电脑（Computer Use）与并行调用工具</b>，多步骤任务表现更好；飞书维护的国产大模型一览（12/14 核对）也记录了这一版本，权重已开源。<b>aipricecompare 12/16 页面再次确认：DeepSeek 2026 年完全免费，无付费套餐、无广告、无付费墙</b>；商业化只在 API 侧按 token 计费（高峰时段双倍），与个人用户无关。同期国家智慧教育平台"人工智能教育—用 AI"板块新增十几款工具，其中<b>九章理科智能讲题</b>由暨南大学与好未来联合申报，采用苏格拉底式启发讲解，针对数理化逐步诊断、定位漏洞、推送同类题，全国试用。<a href="https://aitoolsthisweek.com/is-deepseek-free" target="_blank">来源：AI Tools This Week</a>。</p>
+        <div class="news-mean"><b>对老师意味着什么：</b>备课主力依旧零成本，新引擎更适合"一条任务跑到底"。想练学生思路，用国家平台的九章理科智能讲题——它不直接给答案而是逐问引导，比搜题软件更贴合教学；但要注意首次使用需教师账号授权、且 AI 讲解仍需老师把关。</div>
+      </div>
+
+      <div class="news-item warn">
+        <div class="news-date">2026年12月13–18日 · 各产品官网 / 价格追踪站（收费 · 备查）</div>
+        <h4>12/18 收费地图：DeepSeek、元宝、文心仍零成本；Kimi 现行价月付 49–1399、年付更低，豆包学生 38 元 12/31 到期，千问取消每日登录积分</h4>
+        <p>本周公开价格核验：<b>DeepSeek 官方无个人会员或付费套餐</b>；<b>腾讯元宝中国区 App 无内购</b>，官方称暂无收费计划；<b>文心一言自 2025/4/1 全面免费并退款</b>。已分层产品：<b>Kimi 官网现行价</b>月付 Go 49/Plus 99/Pro 199/Max 699/Ultra 1399 元，年付折算约 39/79/159/559/1119 元每月，会员功能共用月度额度池、当月清零；<b>豆包</b>标准/加强/高级连续包月 68/200/500 元，学生认证标准套餐 38 元（学生特惠一期 8/10–12/31、认证有效 6 个月、仅电脑端办理、带 2.5 倍免费额度）；<b>千问</b>11/1 起取消新注册与付费用户"每日登录赠积分"，改新人 300 积分（3 个月）+ 每月 1 日 100 积分；智谱清言 VIP 79 / SVIP 229 元；WPS 灵犀标准版 48 元/月。另：豆包本次教师 6 个月免费会员是独立活动，与学生特惠是两套规则。<a href="https://www.kimi.com/membership/pricing" target="_blank">Kimi 价格页</a>。</p>
+        <div class="news-mean"><b>对老师意味着什么：</b>备课、出卷、批改仍有零成本组合，不必同时开多家会员。豆包教师福利可当主力薅半年；真要付费，Kimi 选年付更划算、且额度池共用别重复买。凡"永久会员"多是非官方说法，付款前认准官网实时价格页。</div>
+      </div>
+
+      <div class="news-item edu">
+        <div class="news-date">2026年12月14日 · 教育部（政策 · 落地信号）</div>
+        <h4>《中小学生人工智能素养框架（2026年版）》12/14 正式上网发布：四维 12 指标分三学段，纳入综合素质评价，AI 素养纳入教师职前职后培训体系</h4>
+        <p>教育部办公厅印发《中小学生人工智能素养框架（2026 年版）》（文件落款 11 月 17 日），<b>12 月 14 日由教育部全国青少年普法网正式公开</b>。框架以"人机协同中的人类主导"为核心理念，构建<b>价值观、知识、技能、思维四维共 12 项指标</b>：小学重感知体验、初中重理解应用、高中重综合创新。要求将学生 AI 素养<b>纳入教育质量评估体系与学生综合素质评价体系</b>，建立分学段、分层级常态化监测机制，避免误用滥用；同时<b>将 AI 素养纳入教师职前培养和职后培训体系</b>，开展分层分类专题培训，提升教师在人机协同环境下的教学指导能力，并要求用好国家中小学智慧教育平台。<a href="https://qspfw.moe.gov.cn/html/hotnews/20261214/24677.html" target="_blank">来源：教育部全国青少年普法网</a>。</p>
+        <div class="news-mean"><b>对老师意味着什么：</b>AI 素养从"用不用"变成"要评价、要培训"的硬要求，且明确落在老师身上。不必焦虑：免费学习入口已备好——国家平台教师发展中心 AI 素养专区（学/用/研/创/展）对照练、留存学习记录，既是备课提升也是职称评优的可佐证材料。</div>
+      </div>
+
+      <div class="news-item good">
+        <div class="news-date">2026年12月4–16日 · OpenAI / Anthropic / Google / 多家横评（国际 · 免费额度核验）</div>
+        <h4>国外教师工具免费口径更新：ChatGPT/Claude 教师版免费至 2028 年、Gemini 全教育版本免费（3 个锚点），但均限美国 K-12；MagicSchool 每周约 20 次、Brisk 教师版免费、Gamma 400 credits 不刷新</h4>
+        <p>12 月多家横评核验：<b>ChatGPT for Teachers 免费至 2028 年 6 月</b>（12/3 OpenAI 办全区推广线上分享）、<b>Claude for Teachers 免费至 2028 年 7 月 30 日</b>（含 Pro 功能、Claude Code/Cowork、50 州课标连接、MagicSchool/Canva 等教育连接器、数据不用于训练）、<b>Gemini for Education 随 Workspace for Education 免费</b>（Deep Research、Canvas、Gemini Notebook 等）——三者构成美国 K-12 的免费"锚点"，但<b>均需美国学校邮箱与在职核验，国内教师拿不到</b>。真正国内可用的是仅需科学上网的一批：<b>MagicSchool</b> 80+ 工具每周约 20 次生成、<b>Brisk</b> 教师版 20+ 工具免费、<b>Khanmigo</b> 教师工具免费（学生端需学校/学区开通）、<b>Wayground</b>（原 Quizizz）Basic 免费；<b>Gamma 免费 400 credits 一次性、不按月补</b>。Canva 教育版需 K-12 教师认证（国内可直注 canva.cn）。<a href="https://aipricecompare.org/best/best-ai-for-teachers.html" target="_blank">参考：12月16日教师工具价格横评</a>。</p>
+        <div class="news-mean"><b>对老师意味着什么：</b>"免费"要连同身份门槛和刷新周期一起看。美国三大教师计划看着诱人但国内够不着，别在上面浪费时间；真能用的是 MagicSchool、Brisk、Wayground 这批——邮箱注册、仅需科学上网，但额度有限，留给最费时的教案与批改。所有工具的学生资料先脱敏。</div>
+      </div>
+
+      <!-- 对比表 -->
+      <div class="section-title">国产主流大模型收费政策对比（备查）</div>
+      <div class="section-desc">截至 2026年12月18日。红色为付费门槛，绿色为老师可零成本使用的部分；价格随时可能调整，下单前以产品内实时页面为准。</div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>产品</th><th>出品方</th><th>个人端是否免费</th><th>付费档位</th><th>免费版关键限制</th><th>教师推荐度</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><b>豆包工作 · 教师工作台</b></td><td>字节跳动</td>
+              <td class="free-cell">教师认证免费 6 个月 ✅</td>
+              <td class="free-cell">教师专属会员价值 1053 元，含每月 68 元标准套餐等值额度 + 创作额度包（领至 2027/1/31）<br>常规：标准 68 / 加强 200 / 高级 500 元每月，学生 38 元</td>
+              <td>电脑版发口令「教师认证」完成身份认证即可领，个人/团体均可；认证有效 6 个月、权益 6 个月；学生特惠一期至 12/31、仅电脑端办理</td>
+              <td>★★★★★ 本期头条福利</td>
+            </tr>
+            <tr>
+              <td><b>腾讯 WorkBuddy（教育公益版）</b></td><td>腾讯 SSV</td>
+              <td class="free-cell">教师认证免费 ✅</td>
+              <td class="free-cell">教育公益版：认证教师每月 2000 额度 × 12 个月<br>Hy4 flash：12 月每日免费额度至 12/31</td>
+              <td>每月 1 日自动补充教育额度，用尽仍可调用免费模型；Hy4 flash 每日额度用尽可扣积分续用、12/31 到期恢复计费；仅面向 K12 教师，经腾讯 SSV 公众号提交身份</td>
+              <td>★★★★★ 教育公益+限免</td>
+            </tr>
+            <tr>
+              <td><b>DeepSeek</b></td><td>深度求索</td>
+              <td class="free-cell">完全免费 ✅</td>
+              <td class="free-cell">C 端无付费套餐（12/16 再核验）</td>
+              <td>网页/App 对话免费，商业化主要在 API；12/14 更新 V4.1-Flash-1214、强化电脑操作。算力账单仅展示成本不扣费，谨防第三方套壳"会员"骗局</td>
+              <td>★★★★★ 首选主力</td>
+            </tr>
+            <tr>
+              <td><b>腾讯元宝</b></td><td>腾讯</td>
+              <td class="free-cell">完全免费 ✅</td>
+              <td class="free-cell">未设付费版本</td>
+              <td>Word / Excel / PPT 全套文件生成免费、无次数上限；官方确认暂无收费计划，重度使用可能排队</td>
+              <td>★★★★★ 出课件首选</td>
+            </tr>
+            <tr>
+              <td><b>文心助手 / 文心一言</b></td><td>百度</td>
+              <td class="free-cell">完全免费 ✅</td>
+              <td class="free-cell">所有功能免费</td>
+              <td>任务引擎 2.0 全免费；文心一言 2025/4/1 起全面免费并退还存量付费；"文心老师"动态板书讲题（数学作图已上线）</td>
+              <td>★★★★★ 讲题可视化首选</td>
+            </tr>
+            <tr>
+              <td><b>千问（原通义千问）</b></td><td>阿里巴巴</td>
+              <td class="free-cell">基础免费 ✅</td>
+              <td class="pay-cell">办公助理会员：高级 19 / 精英 49 / 旗舰 128 元每月（包年 200/568/1499）<br>9/9 起师生教育计划半价（高级 9.9 / 精英 25）<br>视频生成额度另计</td>
+              <td>个人端基础对话、写作、长文档解析免费；<b>11/1 起取消每日登录赠积分</b>，改新人 300 积分（3 个月）+ 每月 1 日 100 积分；Qwen3.8 系列限时免费</td>
+              <td>★★★★☆ 长文档强，薅半价</td>
+            </tr>
+            <tr>
+              <td><b>豆包（个人版）</b></td><td>字节跳动</td>
+              <td>基础免费</td>
+              <td class="pay-cell">68 / 200 / 500 元每月<br>学生认证 38 元（一期至 12/31）</td>
+              <td>基础搜索/问答/写作/生图永久免费；专家模式、办公任务、高清生图、长文档按额度。教师另可免费领 6 个月会员（见上）</td>
+              <td>★★★★☆ 教师免费福利叠加</td>
+            </tr>
+            <tr>
+              <td><b>Kimi</b></td><td>月之暗面</td>
+              <td class="pay-cell">已分层收费</td>
+              <td class="pay-cell">月付 Go 49 / Plus 99 / Pro 199 / Max 699 / Ultra 1399 元（12/18 官网现行）<br>年付折算约 39/79/159/559/1119 元每月</td>
+              <td>免费版基础聊天、上传文件、联网可用；深度研究、PPT、网站部署等共用月度额度池、当月清零不结转；会员功能含 K3.1 Pro/高速版、3D 建模、定时任务</td>
+              <td>★★☆☆☆ 额度留给公开课</td>
+            </tr>
+            <tr>
+              <td><b>智谱清言</b></td><td>智谱 AI</td>
+              <td>基础免费</td>
+              <td class="pay-cell">VIP 79 元 / SVIP 229 元每月</td>
+              <td>非会员基础服务免费但可能有限制；高级模型、长文与高额度任务需会员，App 内促销价以实际下单页为准</td>
+              <td>★★★☆☆ 备用·注意涨价</td>
+            </tr>
+            <tr>
+              <td><b>WPS 灵犀</b></td><td>金山办公</td>
+              <td class="pay-cell">专业版 8/3 起收费</td>
+              <td class="pay-cell">标准版 48 元/月（含 5000 灵点）</td>
+              <td>文档内 AI 调用按灵点计费，免费额度有限；认证教师可领 3 个月体验卡（至 2027.12.31）</td>
+              <td>★★☆☆☆ 可用免费方案替代</td>
+            </tr>
+            <tr>
+              <td><b>九章老师 2.0</b></td><td>好未来</td>
+              <td class="free-cell">教师版免费 ✅</td>
+              <td class="free-cell">核心功能免费开放</td>
+              <td>170+ 智能体整合为五大工作台、约 5000 万道精品题、三层记忆与本地沙箱桌面版；服务教师超 30 万</td>
+              <td>★★★★★ 国产垂类首选</td>
+            </tr>
+            <tr>
+              <td><b>国家智慧教育平台</b></td><td>教育部</td>
+              <td class="free-cell">完全免费 ✅</td>
+              <td class="free-cell">公益平台</td>
+              <td>教师实名注册即可，AI 教育板块官方工具 + 教师AI助手（集成九章）+「用 AI」新增十几款工具 + 教师发展中心 AI 素养专区</td>
+              <td>★★★★★ 合规刚需</td>
+            </tr>
+            <tr>
+              <td><b>四川AI助教</b></td><td>四川省教育厅</td>
+              <td class="free-cell">公益免费 ✅</td>
+              <td class="free-cell">全省教师免费开放</td>
+              <td>用"四川省中小学智慧教育平台"账号激活绑定即可；AI教学空间/课堂分析/智能体广场三板块；外省暂不可用</td>
+              <td>★★★★★ 四川教师专属</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="section-title">国外工具门槛速查</div>
+      <div class="section-desc">很多老师卡在"注册不了"。这三类门槛差别很大，先看清楚再花时间。</div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>门槛类型</th><th>代表工具</th><th>需要做什么</th><th>难度</th></tr></thead>
+          <tbody>
+            <tr>
+              <td class="free-cell">仅需科学上网</td>
+              <td>Gemini Notebook（原 NotebookLM）、Gamma、Diffit、Twee、Quizizz/Wayground、Slidesgo、Consensus、MagicSchool、Khanmigo（教师工具免费）、SchoolAI、Eduaide.AI</td>
+              <td>能访问 + 邮箱或 Google 账号注册即可，无需身份证明、无国家限制；但免费额度仍有限（MagicSchool 每周约 20 次、Gamma 400 credits 不刷新、Eduaide 每月 24 credits）</td>
+              <td class="free-cell">低 · 十分钟搞定</td>
+            </tr>
+            <tr>
+              <td class="pay-cell">需额外身份认证（非国家限制）</td>
+              <td>Canva 教育版（全球 K-12/高教教师认证后免费，国内可直注 canva.cn）、Brisk 部分功能（教师免费计划含 20+ 工具，部分新工具属 Pro）</td>
+              <td>Canva 需提交在职证明或学校邮箱完成教师认证；Brisk 需 Google 账号 + Chrome/Edge 扩展，高级功能另需学校或 Pro 方案</td>
+              <td class="pay-cell">中 · 国内老师真能用</td>
+            </tr>
+            <tr>
+              <td class="pay-cell">仅限美国 K-12 · 国内拿不到</td>
+              <td>ChatGPT for Teachers（免费至 2028/6，30 州约 30 万教育者）、Claude for Teachers（免费至 2028/7/30，含 Claude Code/Cowork、50 州课标、教育连接器，数据不用于训练）、Gemini for Education（随 Workspace for Education 免费，2.5 Pro + LearnLM）</td>
+              <td>需美国学校邮箱 + 在职核验，且所在国须为美国；Gemini in Classroom 还需学校管理员开启。中国教师通常无法通过</td>
+              <td class="pay-cell">高 · 国内教师基本无法通过</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </div><!-- /tab2 -->
+
+    <!-- ============ 延伸阅读 ============ -->
+    <div class="cta">
+      <h3>📌 延伸阅读</h3>
+      <div class="cta-links">
+        <a class="cta-link" href="https://junping78.github.io/ai-pm/ai-tools.html" target="_blank">
+          📚 想看完整教师免费 AI 工具库与场景化组合？→ 前往 AI 工具箱
+          <span>按学科、按场景分好类，含 0 元组合 / 备份组合 / 进阶组合三套方案</span>
+        </a>
+        <a class="cta-link" href="https://junping78.github.io/ai-pm/weekly-list.html" target="_blank">
+          📖 查看往期周报 → 教师周报列表
+          <span>第 01–25 期完整存档，可回溯每周收费政策变化</span>
+        </a>
+      </div>
+    </div>
+
+  </div><!-- /content -->
+
+  <div class="footer">
+    <b>教师免费AI工具周报 · 第 26 期</b>　|　编制：刘俊平（AI 项目管理培训咨询师）　|　出刊日期：2026年12月18日<br>
+    本期信息来源于公开报道与各产品官方公告，收费政策与免费额度随时可能调整，付费前请以官网实时说明为准。<br>
+    完整工具库与场景组合见 <a href="https://junping78.github.io/ai-pm/ai-tools.html" target="_blank">AI 工具箱</a>　·　往期存档见 <a href="https://junping78.github.io/ai-pm/weekly-list.html" target="_blank">教师周报列表</a>
+  </div>
+
+</div><!-- /page -->
+</div><!-- /body-inner -->
+
+<script>function switchTab(n){document.querySelectorAll('.tab-panel').forEach(function(p){p.classList.remove('active')});document.getElementById('tab'+n).classList.add('active');document.querySelectorAll('.tab-btn').forEach(function(b){b.classList.remove('active')});document.querySelectorAll('.tab-btn')[n-1].classList.add('active');window.scrollTo({top:document.querySelector('.tab-wrap').offsetTop-60,behavior:'smooth'});}</script>
+
+    <!-- 微信扫码钩子 -->
+    <div style="display:flex;gap:16px;align-items:center;background:#fff;border:1px solid #e7e3f3;border-radius:14px;padding:16px 18px;margin:24px auto 0;max-width:520px;">
+        <img src="../wechat-qr.jpg" alt="微信二维码 JPAILab" style="width:110px;height:110px;object-fit:contain;border-radius:8px;flex-shrink:0;">
+        <div style="font-size:13px;line-height:1.7;color:#444;">
+            <div style="font-weight:700;color:#534AB7;font-size:15px;margin-bottom:4px;">觉得本期有用？加我微信</div>
+            <div style="color:#666;margin-bottom:8px;">扫码加 JPAILab，回复「周报」领本周工具精选清单：</div>
+            <div><b style="color:#534AB7;">周报</b> · 每期 AI 工具精选清单</div>
+            <div><b style="color:#534AB7;">PM</b> · AI 赋能项目管理资料</div>
+            <div><b style="color:#534AB7;">资料</b> · 全站资源导航</div>
+        </div>
+    </div>
+
+</body>
+</html>
